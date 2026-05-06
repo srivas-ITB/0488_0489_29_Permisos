@@ -15,6 +15,7 @@ fun MapScreen() {
     val viewModel: MapViewModel = viewModel()
     val permissionManager = rememberPermissionManager(AppPermission.Location)
     val uiState by viewModel.uiState
+
     LaunchedEffect(permissionManager.status) {
         if (permissionManager.status == PermissionStatus.Unknown) {
             permissionManager.requestPermissions()

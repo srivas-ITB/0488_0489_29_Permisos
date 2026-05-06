@@ -27,6 +27,7 @@ import androidx.lifecycle.viewmodel.compose.viewModel
 import coil.compose.AsyncImage
 import coil.request.ImageRequest
 
+
 import com.example.app29_Permisos.data.utils.FileUtils
 
 @Composable
@@ -44,7 +45,7 @@ fun SelectImageForm() {
     val pickImageLauncher =
         rememberLauncherForActivityResult(ActivityResultContracts.GetContent()) { uri: Uri? ->
             uri?.let { viewModel.setImageUri(it) }
-        } as (Uri?) -> Unit
+        }
 
     Column(
         Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally,

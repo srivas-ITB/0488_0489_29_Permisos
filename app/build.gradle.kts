@@ -106,7 +106,6 @@ dependencies {
 
     //Async Image
     implementation("io.coil-kt:coil-compose:2.7.0")
-
 }
 
 secrets {
